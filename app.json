@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "CORE",
+    "slug": "coree-mobile",
+    "version": "1.0.3",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "core.app.app",
+      "versionCode": 5,
+      "predictiveBackGestureEnabled": false,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#121212"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "2e4f99bd-ae47-402e-9bd6-acfb7e8acf36"
+      }
+    },
+    "plugins": [
+      "expo-audio",
+      "expo-asset",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#121212",
+          "image": "./assets/icon.png",
+          "dark": {
+            "image": "./assets/icon.png",
+            "backgroundColor": "#121212"
+          }
+        }
+      ]
+    ],
+    "owner": "kmahmutanil"
+  }
+}
